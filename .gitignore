@@ -1,0 +1,20 @@
+# dependencies
+node_modules/
+
+# local database (re-created with demo data on first `npm start`)
+data/
+*.db
+*.db-wal
+*.db-shm
+
+# logs / env / OS files
+*.log
+npm-debug.log*
+.env
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# test output
+tests/test-results.json
