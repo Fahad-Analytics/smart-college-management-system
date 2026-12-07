@@ -1,7 +1,7 @@
 {
   "name": "smart-college-management-system",
   "version": "1.0.0",
-  "description": "Smart College Management System - BCA Minor Project (Node.js, Express, SQLite)",
+  "description": "Smart College Management System - MCA Minor Project (Node.js, Express, SQLite)",
   "main": "server.js",
   "scripts": {
     "start": "node server.js",
@@ -15,7 +15,7 @@
     "management",
     "express",
     "sqlite",
-    "bca"
+    "mca"
   ],
   "license": "MIT",
   "engines": {

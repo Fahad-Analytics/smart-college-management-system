@@ -2,7 +2,7 @@
 
 A complete web-based ERP for a college: **students, teachers, courses, attendance, online fees, exams & results, timetable, notice board, library and leave** — with separate portals for **Admin, Teacher and Student**.
 
-BCA Minor Project · Department of CS & IT · Avviare Educational Hub, Sector 62, Noida (Glocal University, Saharanpur)
+MCA Minor Project · Department of CS & IT · Avviare Educational Hub, Sector 62, Noida (Glocal University, Saharanpur)
 
 ---
 
@@ -123,7 +123,7 @@ smart-college-management-system/
 ```bash
 git init
 git add .
-git commit -m "Smart College Management System - BCA minor project"
+git commit -m "Smart College Management System - MCA minor project"
 git branch -M main
 git remote add origin https://github.com/<your-username>/smart-college-management-system.git
 git push -u origin main
